@@ -6,19 +6,19 @@ on:
 
 jobs:
   build:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@y5
+        uses: actions/checkout@v5
 
       - name: Set up Node.jobs
         uses: actions/setup-node@v3
         with:
-          node-verison: 16
+          node-version: 16
 
       - name: Install dependencies
-        run: npm Install
+        run: npm install
 
       - name: Run test
         run: npm test
